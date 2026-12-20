@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SONIX — Emulator</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:linear-gradient(145deg,#080b18,#18294a,#080b18);
+ min-height:100vh;
+}
+header{
+ padding:25px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:27px;font-weight:800;letter-spacing:3px}
+nav a{color:#cbd5e8;text-decoration:none;margin-left:20px}
+main{text-align:center;padding:100px 20px}
+h1{font-size:clamp(48px,10vw,90px);margin:10px}
+h1 span{color:#8bbcff}
+p{color:#bdc9df;font-size:18px;line-height:1.6}
+.panel{
+ max-width:750px;margin:35px auto;padding:35px;
+ background:#ffffff12;border:1px solid #ffffff30;
+ border-radius:28px;backdrop-filter:blur(20px);
+}
+button{
+ padding:14px 25px;border:0;border-radius:30px;
+ background:#8bbcff;color:#071326;font-weight:bold;
+ font-size:16px;cursor:pointer;margin:8px;
+}
+.features{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+ gap:15px;max-width:900px;margin:35px auto;
+}
+.feature{
+ padding:25px;background:#ffffff10;
+ border:1px solid #ffffff25;border-radius:22px;
+}
+footer{text-align:center;padding:30px;color:#8291aa}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">SONIX</div>
+ <nav><a href="#features">Можливості</a><a href="#about">Про нас</a></nav>
+</header>
+<main>
+ <h1>SONIX <span>Emulator</span></h1>
+ <p>Новий погляд на мобільний інтерфейс.<br>Технології. Дизайн. Можливості.</p>
+ <div class="panel">
+  <h2>Welcome to SONIX</h2>
+  <p>Експериментальний проєкт з інтерфейсом у стилі iOS 27 Liquid Glass.</p>
+  <button onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Можливості</button>
+ </div>
+ <h2 id="features">Можливості</h2>
+ <div class="features">
+  <div class="feature"><h3>Graphics</h3><p>Налаштування графіки</p></div>
+  <div class="feature"><h3>Crosshair</h3><p>Редактор прицілу</p></div>
+  <div class="feature"><h3>Game Booster</h3><p>Ігрові налаштування</p></div>
+  <div class="feature"><h3>Aim Training</h3><p>Тренування влучності</p></div>
+ </div>
+ <div id="about"><h2>Про SONIX</h2><p>SONIX — незалежний експериментальний проєкт.</p></div>
+</main>
+<footer>© 2026 SONIX Project</footer>
+</body>
+</html>
